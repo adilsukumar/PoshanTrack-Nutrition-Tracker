@@ -1,4 +1,4 @@
-<p><picture><source media="(max-width: 600px)" srcset="assets/readme/hero-mobile.svg"/><img src="assets/readme/hero.svg" width="100%" alt="PoshanTrack: Small meals. Clearer patterns. Concept artwork, not an app screenshot."/></picture></p>
+<p><picture><source media="(max-width: 600px)" srcset="assets/readme/hero-mobile.svg"/><img src="assets/readme/hero.svg" width="100%" alt="PoshanTrack: an animated meal plate and nutrition trend line. Concept artwork, not an app screenshot."/></picture></p>
 
 <p align="center"><a href="#what-i-built">Overview</a> · <a href="#from-plate-to-progress">Workflow</a> · <a href="#photo-analysis">Photo AI</a> · <a href="#run-locally">Setup</a> · <a href="#privacy-and-scope">Privacy</a> · <a href="#explore-the-source">Source</a></p>
 
@@ -103,6 +103,6 @@ assets/readme/      charcoal, pink and cyan artwork
 
 </details>
 
-<p><picture><source media="(max-width: 600px)" srcset="assets/readme/closing-mobile.svg"/><img src="assets/readme/closing.svg" width="100%" alt="PoshanTrack: Small steps. Clear patterns. Meals, phone steps and weight in one diary."/></picture></p>
+<p><picture><source media="(max-width: 600px)" srcset="assets/readme/closing-mobile.svg"/><img src="assets/readme/closing.svg" width="100%" alt="PoshanTrack: a daily progress chart animates calories, steps and weight history."/></picture></p>
 
 <p align="center"><a href="https://github.com/adilsukumar/PoshanTrack-Nutrition-Tracker/issues">Discuss an improvement</a> · <a href="FOOD_DATA_SOURCES.md">Food provenance</a> · <a href="https://www.adilsukumar.xyz/">Meet the builder</a></p>
