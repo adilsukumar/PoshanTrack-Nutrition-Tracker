@@ -103,4 +103,6 @@ assets/readme/      charcoal, pink and cyan artwork
 
 </details>
 
+<p><picture><source media="(max-width: 600px)" srcset="assets/readme/closing-mobile.svg"/><img src="assets/readme/closing.svg" width="100%" alt="PoshanTrack: Small steps. Clear patterns. Meals, phone steps and weight in one diary."/></picture></p>
+
 <p align="center"><a href="https://github.com/adilsukumar/PoshanTrack-Nutrition-Tracker/issues">Discuss an improvement</a> · <a href="FOOD_DATA_SOURCES.md">Food provenance</a> · <a href="https://www.adilsukumar.xyz/">Meet the builder</a></p>
